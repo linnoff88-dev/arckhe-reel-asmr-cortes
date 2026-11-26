@@ -20,7 +20,7 @@ export function rng(semente) {
 // Três rodadas, cada uma 10 vezes a anterior. Uma fruta inteira nova por rodada.
 //   cai      = a fruta chega na tábua
 //   ini/fim  = primeiro e último corte
-//   despeja  = os pedaços vão para o pote da rodada
+//   despeja  = os pedaços vêo para o pote da rodada
 //   laminas  = quantas lâminas descem juntas em cada golpe
 //   grade    = em quantas células a fruta é dividida (x, y, z): o tamanho final do pedaço
 //   etapas   = quantos cortes em fatias (x), em tiras (z) e picando o monte (picar)

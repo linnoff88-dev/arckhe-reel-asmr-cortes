@@ -1,6 +1,6 @@
 // Objetos já desenhados por dentro. O novo-reel.mjs usa daqui quando o nome bate (sem acento, com hífen).
 // Para um objeto novo: copie um parecido, troque raios e cores, e confira numa foto parada (RECEITA.md, passo 5).
-// Cores em sRGB de 0 a 1. Camadas de dentro para fora; "ate" = fração do raio.
+// Cores em sRGB de 0 a 1. Camadas de dentro para fora; "ate" = fraçêo do raio.
 export const PRONTOS = {
   'maracuja': {
     titulo: 'Maracujá', raios: [4.3, 4.1, 4.6],
@@ -39,7 +39,7 @@ export const PRONTOS = {
     pasta: [0.96, 0.48, 0.12],
   },
   'melao': {
-    titulo: 'Melão', raios: [4.8, 4.4, 5.6],
+    titulo: 'Melêo', raios: [4.8, 4.4, 5.6],
     camadas: [{ ate: 0.3, cor: [0.85, 0.6, 0.35] }, { ate: 0.9, cor: [0.98, 0.65, 0.35] }, { ate: 0.95, cor: [0.75, 0.85, 0.55] }, { ate: 1, cor: [0.7, 0.68, 0.5] }],
     aneis: null, sementes: { de: 0.12, ate: 0.32, passo: 0.55, tamanho: 0.16, densidade: 0.7, cor: [0.97, 0.9, 0.7] },
     pasta: [0.98, 0.66, 0.4],

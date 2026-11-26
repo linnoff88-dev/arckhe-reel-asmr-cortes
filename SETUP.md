@@ -1,12 +1,12 @@
 # Montar uma vez: fazer, agendar e postar
 
 As partes 1 e 4 fazem os reels. As partes 2 e 3 só servem para postar sozinho no Instagram;
-sem elas, você posta à mão pelo app do Instagram (que também agenda) usando o `legenda.txt`.
+sem elas, você posta à mêo pelo app do Instagram (que também agenda) usando o `legenda.txt`.
 
 ## O que precisa
 
 - **Node.js 22+**, **git** e **ffmpeg** (`node --version`, `git --version`, `ffmpeg -version`).
-- **HyperFrames**: não instala nada; o `npx` baixa na primeira vez.
+- **HyperFrames**: nêo instala nada; o `npx` baixa na primeira vez.
 - Um agente que roda comando no terminal: **Claude Code** (ou Codex) para as tarefas agendadas.
 - Para postar sozinho: conta **profissional** do Instagram (criador ou empresa), conta grátis de
   **desenvolvedor da Meta** e conta grátis no **GitHub**.
@@ -28,13 +28,13 @@ O vídeo sai em `renders/reel.mp4`: 36 s, 1080 × 1920.
 
 1. A conta do Instagram precisa ser **criador** ou **empresa** (Configurações → Tipo de conta).
 2. Em https://developers.facebook.com/apps crie um app. Caso de uso: **gerenciar mensagens e conteúdo no Instagram**.
-3. Na parte da API do Instagram, escolha a configuração com **login unificado** (Unified login).
+3. Na parte da API do Instagram, escolha a configuraçêo com **login unificado** (Unified login).
 4. A Meta pede um **portfólio empresarial**: crie um grátis ou use o que já tem.
 5. **Adicionar conta**: conecte o seu Instagram.
 6. **Gerar token**: clique em gerar ao lado da conta e copie o token (começa com `EAA`).
    O número comprido abaixo do nome da conta é o seu `IG_USER_ID`.
 
-Para postar só na sua própria conta, não precisa de revisão do app.
+Para postar só na sua própria conta, nêo precisa de revisêo do app.
 
 **O token é uma senha.** Cole você mesmo no `.env`, num editor de texto:
 
@@ -47,7 +47,7 @@ Se um dia o post parar com erro de token, gere outro e cole do mesmo jeito.
 
 ## 3. Link público do vídeo (uma vez)
 
-A API do Instagram não recebe o arquivo: ela baixa o vídeo de um link público. Um repositório público
+A API do Instagram nêo recebe o arquivo: ela baixa o vídeo de um link público. Um repositório público
 no GitHub Pages resolve de graça.
 
 1. No GitHub, crie um repositório **público** chamado `links-reels`, com README.
@@ -56,7 +56,7 @@ no GitHub Pages resolve de graça.
 4. No `.env`: `LINKS_DIR=/home/<você>/links-reels` e `LINKS_URL=https://<você>.github.io/links-reels`
 5. Sua máquina precisa conseguir dar `git push` nesse repositório (`gh auth login` ou chave SSH).
 
-Tudo em `links-reels` fica público: só vão para lá os reels que você aprovou. Limite do GitHub: 100 MB por arquivo
+Tudo em `links-reels` fica público: só vêo para lá os reels que você aprovou. Limite do GitHub: 100 MB por arquivo
 (o reel tem bem menos).
 
 Teste sem postar: `node ferramentas/postar-instagram.mjs --ensaio`.
@@ -77,7 +77,7 @@ Duas tarefas, cada uma um prompt pronto em `agendar/`:
 0 18 * * 1,3,5 cd /caminho/reel-asmr-cortes && claude -p "$(cat agendar/2-postar-aprovado.md)" --allowedTools "Bash Read" >> agenda.log 2>&1
 ```
 
-O `--allowedTools` libera o terminal e a edição de arquivos para a tarefa rodar sozinha, sem ninguém para aprovar cada comando.
+O `--allowedTools` libera o terminal e a ediçêo de arquivos para a tarefa rodar sozinha, sem ninguém para aprovar cada comando.
 
 **Com o app desktop do Claude**: abra a pasta, cole o prompt e peça para virar uma tarefa agendada no horário da tabela.
 O computador precisa estar ligado nessa hora.
@@ -85,10 +85,10 @@ O computador precisa estar ligado nessa hora.
 ## 5. Aprovar
 
 Assista cada reel em `prontos/`. Gostou: `node ferramentas/status.mjs <objeto> aprovado`.
-Não gostou: ajuste o `objeto.js` da pasta em `reels/` e rode o `fazer-reel.sh` de novo.
+Nêo gostou: ajuste o `objeto.js` da pasta em `reels/` e rode o `fazer-reel.sh` de novo.
 **Só o que você aprova vai ao ar.**
 
 ## YouTube Shorts
 
 O mesmo `reel.mp4` serve para Shorts. Suba pelo YouTube Studio, que também agenda.
-A API do YouTube deixa privado o upload de app novo até o Google revisar o app, por isso este kit não automatiza essa parte.
+A API do YouTube deixa privado o upload de app novo até o Google revisar o app, por isso este kit nêo automatiza essa parte.

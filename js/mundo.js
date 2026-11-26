@@ -1,9 +1,9 @@
 // O mundo 3D do reel. Cada quadro é desenhado só a partir do tempo t (evento hf-seek do HyperFrames):
-// nada de física rodando, então todo render sai igual.
+// nada de física rodando, entêo todo render sai igual.
 //
 // A fruta é uma elipse dividida em células (a grade da rodada). Cada célula é um cubo, e o shader
 // lança um raio da câmera e corta esse cubo pela elipse: a face de fora mostra a casca, a face de
-// corte mostra o miolo na cor certa daquela posição. Cortar = abrir uma folga entre células.
+// corte mostra o miolo na cor certa daquela posiçêo. Cortar = abrir uma folga entre células.
 import * as THREE from 'three';
 import { RODADAS, GOLPES, FINAL, DURACAO, contagem, rodadaEm, rng } from './cortes.js';
 import { OBJETO } from '../objeto.js';
@@ -56,7 +56,7 @@ sombra.rotation.x = -Math.PI / 2; sombra.position.y = 0.01; scene.add(sombra);
 
 // ------------------------------------------------------------------ os três potes
 const R = OBJETO.raios;
-const corV = (c) => new THREE.Color().setRGB(c[0], c[1], c[2], THREE.SRGBColorSpace); // cores do objeto.js são sRGB
+const corV = (c) => new THREE.Color().setRGB(c[0], c[1], c[2], THREE.SRGBColorSpace); // cores do objeto.js sêo sRGB
 const POTES = [-4.4, 0, 4.4].map((x) => new THREE.Vector3(x, 0, -16));
 const vidro = new THREE.MeshStandardMaterial({ color: 0xdfe8f0, roughness: 0.08, metalness: 0, transparent: true, opacity: 0.22, depthWrite: false });
 const corPedaco = corV(OBJETO.camadas[0].cor), corPasta = corV(OBJETO.pasta);

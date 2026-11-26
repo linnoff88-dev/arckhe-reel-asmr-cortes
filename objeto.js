@@ -1,5 +1,5 @@
 // O objeto deste reel. É o ÚNICO arquivo que muda de um reel para outro (ver RECEITA.md).
-// Medidas em centímetros. Cores em RGB de 0 a 1. "ate" = até que fração do raio vai a camada
+// Medidas em centímetros. Cores em RGB de 0 a 1. "ate" = até que fraçêo do raio vai a camada
 // (0 = centro, 1 = casca), da camada de dentro para a de fora.
 // Para trocar de objeto: node ferramentas/novo-reel.mjs <nome> (usa ferramentas/objetos-prontos.js).
 export const OBJETO = {
