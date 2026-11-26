@@ -6,7 +6,7 @@
 </div>
 
 
-[![Reels ASMR no automêÂ¡tico](guia/assets/banner.jpg)](https://inematds.github.io/reel-asmr-cortes/guia/)
+[![Reels ASMR no automêÂ¡tico](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/)
 
 **ê°Å¸â¡Â§ê°Å¸â¡Â· [PortuguêÂªs](README.md) êÂ· ê°Å¸â¡Âºê°Å¸â¡Â¸ [English](README.en.md) êÂ· ê°Å¸â¡Âªê°Å¸â¡Â¸ [EspaêÂ±ol](README.es.md)**
 
@@ -16,14 +16,14 @@ Reels "satisfatêÂ³rios" (ASMR) seguram as pessoas na tela, mas produzir tod
 
 ## ê°Å¸ââ Guia de uso
 
-Guia completo (landing + passo a passo): **https://inematds.github.io/reel-asmr-cortes/guia/**
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-/guia/**
 
 ê°Å¸Å½Â¬ VêÂ­deo: https://www.youtube.com/watch?v=ILIh5bg7cEs
 
 ## ComeêÂ§ar
 
 ```bash
-git clone https://github.com/inematds/reel-asmr-cortes.git
+git clone https://github.com/linnoff88-dev/reel-asmr-cortes.git
 cd reel-asmr-cortes
 node ferramentas/som.mjs
 npx --yes hyperframes@0.9.37 check

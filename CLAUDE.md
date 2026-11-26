@@ -2,7 +2,7 @@
 
 Fábrica de reels ASMR: fruta em 3D cortada 10 → 100 → 1.000 vezes (HyperFrames + Three.js), série por `objetos.csv`, aprovaçêo humana, post no Instagram pela Graph API.
 
-- Autor dos commits: `inematds <inematds@gmail.com>`. Push do `.github/workflows/` vai por SSH.
+- Autor dos commits: `linnoff88-dev <linnoff88-dev@gmail.com>`. Push do `.github/workflows/` vai por SSH.
 - Um reel novo = só o `objeto.js` muda (`RECEITA.md`). Visual, ritmo e som ficam no molde (raiz).
 - `js/cortes.js` é o relógio único: contador, lâminas e som leem a mesma lista. Nêo criar tempo em outro lugar.
 - Nada de física rodando nem `Math.random()`: tudo é funçêo de `t` e da semente.
