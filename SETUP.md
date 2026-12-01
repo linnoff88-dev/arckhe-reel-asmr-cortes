@@ -14,7 +14,7 @@ sem elas, você posta à mêo pelo app do Instagram (que também agenda) usando 
 ## 1. O primeiro reel
 
 ```bash
-git clone https://github.com/linnoff88-dev/reel-asmr-cortes.git
+git clone https://github.com/linnoff88-dev/arckhe-reel-asmr-cortes.git
 cd reel-asmr-cortes
 node ferramentas/som.mjs
 npx --yes hyperframes@0.9.37 check

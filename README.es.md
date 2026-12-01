@@ -1,6 +1,6 @@
 # reel-asmr-cortes — Fábrica de reels ASMR
 
-[![Reels ASMR en automático](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/es/)
+[![Reels ASMR en automático](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-reel-asmr-cortes/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,14 +10,14 @@ Los reels "satisfactorios" (ASMR) mantienen a la gente frente a la pantalla, per
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-/guia/es/**
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-reel-asmr-cortes/guia/es/**
 
 🎬 Video: https://www.youtube.com/watch?v=ILIh5bg7cEs
 
 ## Empezar
 
 ```bash
-git clone https://github.com/linnoff88-dev/reel-asmr-cortes.git
+git clone https://github.com/linnoff88-dev/arckhe-reel-asmr-cortes.git
 cd reel-asmr-cortes
 node ferramentas/som.mjs
 npx --yes hyperframes@0.9.37 check

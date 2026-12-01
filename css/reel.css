@@ -1,10 +1,10 @@
-/* Visual ARCKHÉ: preto #0c0c10, amarelo #FACC15 só no destaque, títulos Sora, números Montserrat. Fontes locais. */
+/* Visual ARCKHÉ: preto #0a0a14, amarelo #6C67BD só no destaque, títulos Sora, números Montserrat. Fontes locais. */
 @font-face { font-family: Sora; src: url(../fontes/Sora.ttf); font-weight: 100 900; }
 @font-face { font-family: Montserrat; src: url(../fontes/Montserrat-Black.ttf); font-weight: 900; }
 @font-face { font-family: "JetBrains Mono"; src: url(../fontes/JetBrainsMono-Bold.ttf); font-weight: 700; }
 @font-face { font-family: Inter; src: url(../fontes/Inter-Bold.ttf); font-weight: 700; }
 
-:root { --amarelo: #FACC15; --preto: #0c0c10; --tinta: #ffffff; --mut: rgba(255,255,255,.6); }
+:root { --amarelo: #6C67BD; --preto: #0a0a14; --tinta: #ffffff; --mut: rgba(255,255,255,.6); }
 * { margin: 0; padding: 0; box-sizing: border-box; }
 html, body { width: 1080px; height: 1920px; overflow: hidden; background: var(--preto); }
 #root { position: relative; width: 100%; height: 100%; overflow: hidden; }

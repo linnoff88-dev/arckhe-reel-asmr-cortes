@@ -1,6 +1,6 @@
 # reel-asmr-cortes — ASMR reel factory
 
-[![Reels ASMR on autopilot](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/en/)
+[![Reels ASMR on autopilot](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-reel-asmr-cortes/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,14 +10,14 @@
 
 ## 📖 User guide
 
-Complete guide (landing page + step-by-step instructions): **https://linnoff88-dev.github.io/arckhe-/guia/en/**
+Complete guide (landing page + step-by-step instructions): **https://linnoff88-dev.github.io/arckhe-reel-asmr-cortes/guia/en/**
 
 🎬 Video: https://www.youtube.com/watch?v=ILIh5bg7cEs
 
 ## Get started
 
 ```bash
-git clone https://github.com/linnoff88-dev/reel-asmr-cortes.git
+git clone https://github.com/linnoff88-dev/arckhe-reel-asmr-cortes.git
 cd reel-asmr-cortes
 node ferramentas/som.mjs
 npx --yes hyperframes@0.9.37 check
