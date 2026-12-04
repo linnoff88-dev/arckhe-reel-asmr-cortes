@@ -1,6 +1,6 @@
 # reel-asmr-cortes — ASMR reel factory
 
-[![Reels ASMR on autopilot](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-reel-asmr-cortes/guia/en/)
+[![Reels ASMR on autopilot](https://linnoff88-dev.github.io/arckhe-reel-asmr-cortes/guia/)](https://linnoff88-dev.github.io/arckhe-reel-asmr-cortes/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
